@@ -22,3 +22,6 @@
 3.	中間偏上有個大圖片(有關踩地雷)
 4.	中間有個開始遊戲
 5.	最右上可以選擇英語或簡體中文
+
+`<p data-height="265" data-theme-id="0" data-slug-hash="vvKBwr" data-default-tab="css,result" data-user="imfeng" data-pen-title="bombgame" style="height: 265px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; border: 2px solid black; margin: 1em 0; padding: 1em;" class="codepen"><span>See the Pen <a href="https://codepen.io/imfeng/pen/vvKBwr/">bombgame</a> by imfeng (<a href="https://codepen.io/imfeng">@imfeng</a>) on <a href="https://codepen.io">CodePen</a>.</span></p>
+<script async src="https://static.codepen.io/assets/embed/ei.js"></script>`
